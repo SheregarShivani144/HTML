@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>New Employee Details Form</title>
+</head>
+<body>
+  <h2>New Employee Details Form</h2>
+
+  <form>
+      <legend><b>Personal Details</b></legend>
+      Title: <input type="text" name="title" required>
+      First Name: <input type="text" name="firstName" required>
+      Middle Name: <input type="text" name="middleName">
+      Surname: <input type="text" name="surname" required><br>
+
+      Gender:
+      <input type="radio" name="gender" value="male" required> Male
+      <input type="radio" name="gender" value="female" required> Female<br>
+
+      Birth Date: <input type="date" name="birthDate" required><br>
+
+      Address:
+      Street Address: <input type="text" name="street1" >
+      Street Address Line 2: <input type="text" name="street2"><br>
+      Suburb: <input type="text" name="suburb">
+      State: <input type="text" name="state">
+      Postcode: <input type="text" name="postcode"><br>
+
+      Contact:
+      Home Phone: <input type="tel" name="homePhone">
+      Mobile Phone: <input type="tel" name="mobilePhone">
+      Email Address: <input type="email" name="email"><br>
+
+      Are you an Australian? 
+      <input type="radio" name="australian" value="yes"> Yes
+      <input type="radio" name="australian" value="no"> No<br>
+
+      Do you have a working visa?
+      <input type="radio" name="visa" value="yes"> Yes
+      <input type="radio" name="visa" value="no"> No<br>
+      <legend><b>Employment Details</b></legend>
+      Job Title: <input type="text" name="jobTitle"><br>
+      Commencement Date: <input type="date" name="startDate"><br>
+      File Tax Number: <input type="text" name="taxNumber"><br>
+
+      Employment Status:
+      <input type="radio" name="status" value="fulltime"> Full Time
+      <input type="radio" name="status" value="parttime"> Part Time
+      <input type="radio" name="status" value="temporary"> Temporary
+      <input type="radio" name="status" value="casual"> Casual<br>
+      <legend><b>Emergency Contact Details</b></legend>
+      Name: Title: <input type="text" name="title" required>
+      First Name: <input type="text" name="firstName" required>
+      Middle Name: <input type="text" name="middleName">
+      Surname: <input type="text" name="surname" required><br>
+      Relationship: <input type="text" name="relationship"><br>
+      Home Phone: <input type="tel" name="emergencyHome"><br>
+      Mobile Phone: <input type="tel" name="emergencyMobile"><br>
+      Address: <input type="text" name="emergencyAddress"><br>
+      <legend><b>Banking Details</b></legend>
+      Bank Name: <input type="text" name="bankName">
+      Branch: <input type="text" name="branch">
+      BSB Number: <input type="text" name="bsb"><br>
+      Account Number: <input type="text" name="accountNumber">
+      Account Name: <input type="text" name="accountName"><br>
+    <br>
+    <label for="Signature">Employee Signature</label>
+    <input type="text" name="signature" id="signature"><br>
+    <input type="text" placeholder="Print your name here"><br>
+    <input type="text" placeholder="Enter date  here"><br>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

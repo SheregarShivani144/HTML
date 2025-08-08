@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Invoice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .invoice-box {
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      border: 1px solid #eee;
+      line-height: 24px;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table td {
+      padding: 8px;
+      vertical-align: top;
+    }
+    table th {
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: left;
+      padding: 8px;
+    }
+    .header, .footer {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .right {
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+
+<div class="invoice-box">
+  <div class="header">
+    <h2>Company Name</h2>
+    <p>Address, City, State ZIP<br>Phone, Fax<br>Email, Website, Company#</p>
+  </div>
+
+  <h3 style="text-align:right;">Job Invoice</h3>
+  <table>
+    <tr>
+      <td><strong>Bill To:</strong><br>Name<br>Address<br>City, State ZIP<br>Country<br>Phone</td>
+      <td class="right"><strong>Date:</strong> ___________<br><strong>Invoice #:</strong> ___________</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <table border="1">
+    <tr>
+      <th>Start Date</th>
+      <th>Finish Date</th>
+      <th>Job Address</th>
+      <th>Client Name</th>
+    </tr>
+    <tr>
+      <td height="30px"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <br>
+
+  <table border="1">
+    <tr>
+      <th>Item ID</th>
+      <th>Description</th>
+      <th>Quantity</th>
+      <th>Unit Price</th>
+      <th>Line Total</th>
+    </tr>
+    <!-- Repeat this row as needed -->
+    <tr>
+      <td height="30px"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <br>
+
+  <table>
+    <tr>
+      <td class="right"><strong>SUBTOTAL:</strong> ___________</td>
+    </tr>
+    <tr>
+      <td class="right"><strong>EST. TAX:</strong> ___________</td>
+    </tr>
+    <tr>
+      <td class="right"><strong>TOTAL:</strong> ___________</td>
+    </tr>
+    <tr>
+      <td class="right"><strong>PAID:</strong> ___________</td>
+    </tr>
+    <tr>
+      <td class="right"><strong>TOTAL DUE:</strong> ___________</td>
+    </tr>
+  </table>
+
+  <div class="footer">
+    <p>Thank you for your business!</p>
+  </div>
+</div>
+
+</body>
+</html>
+
